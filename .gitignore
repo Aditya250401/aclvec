@@ -1,0 +1,22 @@
+# Build output and test binaries
+/bin/
+*.exe
+*.test
+
+# Coverage and profiles
+*.out
+*.pprof
+
+# Local environment
+.env
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets (downloaded, never committed)
+/data/
+*.fvecs
+*.ivecs
+*.bvecs
